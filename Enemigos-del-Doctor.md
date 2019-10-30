@@ -1,6 +1,9 @@
 El Doctor con sus numerosos viajes por el espacio y el tiempo, incluso haciendo el bien se ha ido ganando sus enemigos (Estos enemigos son todos aquellos que han hecho planes en  contra de alguien o alguna civilización y sus planes han sido frustrados por el Doctor)
 
-|ENEMIGO    | DESCRIPCiÓN   | ORIGEN   |
-| ----------|---------------|----------|
-
+|ENEMIGO    | DESCRIPCiÓN   | ORIGEN   | FOTO |
+| ----------|---------------|----------|------|
+|dalek      |Es el enemigo principal del doctor, creados por Davros, un genio malvado, los Daleks no tienen sentimientos a parte del odio, y su unica misión es EXTERMINAR| Vienen del planeta SKARO|![dalek](https://vignette.wikia.nocookie.net/doctorwho/images/f/fb/Dalek_doctor_who_dw_desktop_1012x1922_wallpaper-389433.jpg/revision/latest/scale-to-width-down/263?cb=20120703190224&path-prefix=es)|
+|Angeles llorones| Los Angeles llorones son una especie humanoide con alas de angel, tienen la aparencia de una estatua de un angel que llora mientras se les mira, pero esto es por causa de su evolución, cuando no se les mira son unos seres muy rapidos, pero al tener la desventaja de que cuando alguien los mira se petrifican pues se tapan los ojos para no mirarse entre ellos, y asi no quedarse petrificados para siempre|proceden de los inicios del universo|![angel](https://i.imgur.com/qLVVAZD.png)|
+|Cybermen|Los Cybermen son una "raza" de humanoides robóticamente mejorados. Su estilo y diseño ha variado muchas veces a lo largo del tiempo y espacio.| Los dos grupos principales a partir de los cuales ha surgido el resto de derivaciones son los Cybermen originarios del planeta Mondas y los Cybermen creados por Industrias Cybus en el planeta tierra de una dimensión alternativa|![cybermen](https://asset-manager.bbcchannels.com/i/2fcb31uo0wv1000)|
+|El Amo|El Amo es otro señor del tiempo, un renegado que se escondió como un humano durante mucho tiempo, tiene como objetivo ser el amo de todo el universo y hacer daño al Doctor.|Su planeta natal es Galifrey, pero vive durante muchos años en la Tierra|![Amo](https://sm.ign.com/ign_es/screenshot/default/20170507172122_cbsb.jpg)|
 
